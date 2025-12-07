@@ -1,0 +1,276 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Cahier 96 pages - Ligné",
+      "description": "Cahier A4 96 pages ligné, couverture rigide.",
+      "price": 2.5,
+      "quantity": 120,
+      "category": "Cahiers",
+      "imageUrl": "https://picsum.photos/seed/cahier1/600/400",
+      "selected": true,
+      "available": true
+    },
+    {
+      "id": "2",
+      "name": "Cahier 48 pages - Quadrillé",
+      "description": "Petit cahier A5 48 pages quadrillé, idéal pour maths.",
+      "price": 1.3,
+      "quantity": 220,
+      "category": "Cahiers",
+      "imageUrl": "https://picsum.photos/seed/cahier2/600/400",
+      "selected": false,
+      "available": true
+    },
+    {
+      "id": "3",
+      "name": "Stylo bille Bleu - Pack 5",
+      "description": "Pack de 5 stylos bille encre gel, confort d'écriture.",
+      "price": 3,
+      "quantity": 450,
+      "category": "Stylos",
+      "imageUrl": "https://picsum.photos/seed/pen1/600/400",
+      "selected": true,
+      "available": true
+    },
+    {
+      "id": "4",
+      "name": "Crayon HB - Pack 10",
+      "description": "Crayons graphite HB, qualité standard scolaire.",
+      "price": 2,
+      "quantity": 500,
+      "category": "Crayons",
+      "imageUrl": "https://picsum.photos/seed/pencil1/600/400",
+      "selected": false,
+      "available": true
+    },
+    {
+      "id": "5",
+      "name": "Gomme Blanche",
+      "description": "Gomme blanche sans résidus.",
+      "price": 0.6,
+      "quantity": 800,
+      "category": "Gommes",
+      "imageUrl": "https://picsum.photos/seed/eraser1/600/400",
+      "selected": false,
+      "available": true
+    },
+    {
+      "id": "6",
+      "name": "Trousse 3 compartiments",
+      "description": "Trousse spacieuse avec fermeture zippée et poche intérieure.",
+      "price": 9.5,
+      "quantity": 140,
+      "category": "Trousse & Organisateurs",
+      "imageUrl": "https://picsum.photos/seed/pencilcase1/600/400",
+      "selected": true,
+      "available": true
+    },
+    {
+      "id": "7",
+      "name": "Sac à dos scolaire 20L",
+      "description": "Sac à dos ergonomique 20L, poche ordinateur 13\".",
+      "price": 35,
+      "quantity": 60,
+      "category": "Sacs",
+      "imageUrl": "https://picsum.photos/seed/backpack1/600/400",
+      "selected": true,
+      "available": true
+    },
+    {
+      "id": "8",
+      "name": "Colle en bâton 35g",
+      "description": "Colle sans solvant, idéale pour papier et carton.",
+      "price": 1.1,
+      "quantity": 300,
+      "category": "Colles",
+      "imageUrl": "https://picsum.photos/seed/glue1/600/400",
+      "selected": false,
+      "available": true
+    },
+    {
+      "id": "9",
+      "name": "Ciseaux scolaires 13cm",
+      "description": "Ciseaux à bouts ronds pour enfants.",
+      "price": 1.8,
+      "quantity": 210,
+      "category": "Ciseaux & Découpe",
+      "imageUrl": "https://picsum.photos/seed/scissors1/600/400",
+      "selected": false,
+      "available": true
+    },
+    {
+      "id": "10",
+      "name": "Feutres de coloriage - 12 couleurs",
+      "description": "Pack 12 feutres lavables, pointe fine.",
+      "price": 6.5,
+      "quantity": 180,
+      "category": "Peinture & Dessin",
+      "imageUrl": "https://picsum.photos/seed/markers1/600/400",
+      "selected": true,
+      "available": true
+    },
+    {
+      "id": "11",
+      "name": "Règle 30 cm plastique",
+      "description": "Règle transparente 30 cm, graduations précises.",
+      "price": 0.9,
+      "quantity": 400,
+      "category": "Règles & Mesure",
+      "imageUrl": "https://picsum.photos/seed/ruler1/600/400",
+      "selected": false,
+      "available": true
+    },
+    {
+      "id": "12",
+      "name": "Calculatrice scientifique",
+      "description": "Calculatrice scientifique pour collège/lycée, fonctions avancées.",
+      "price": 18,
+      "quantity": 45,
+      "category": "Calculatrices",
+      "imageUrl": "https://picsum.photos/seed/calc1/600/400",
+      "selected": false,
+      "available": true
+    },
+    {
+      "id": "13",
+      "name": "Agenda scolaire 2025-2026",
+      "description": "Agenda hebdomadaire, planification, calendrier scolaire.",
+      "price": 4.75,
+      "quantity": 130,
+      "category": "Agendas & Organiseurs",
+      "imageUrl": "https://picsum.photos/seed/agenda1/600/400",
+      "selected": false,
+      "available": true
+    },
+    {
+      "id": "14",
+      "name": "Pochette perforée A4 (x10)",
+      "description": "Lot de 10 pochettes perforées transparentes.",
+      "price": 2.8,
+      "quantity": 260,
+      "category": "Classement",
+      "imageUrl": "https://picsum.photos/seed/sleeves1/600/400",
+      "selected": false,
+      "available": true
+    },
+    {
+      "id": "15",
+      "name": "Chemise cartonnée A4 - pack 5",
+      "description": "Chemises cartonnées avec rabat, pack de 5 couleurs.",
+      "price": 5.2,
+      "quantity": 95,
+      "category": "Classement",
+      "imageUrl": "https://picsum.photos/seed/folder1/600/400",
+      "selected": false,
+      "available": true
+    },
+    {
+      "id": "16",
+      "name": "Feuilles A4 80g - Ramette 500",
+      "description": "Papier multifonction 80g pour imprimante et photocopie.",
+      "price": 6,
+      "quantity": 60,
+      "category": "Papeterie",
+      "imageUrl": "https://picsum.photos/seed/paper1/600/400",
+      "selected": false,
+      "available": true
+    },
+    {
+      "id": "17",
+      "name": "Taille-crayons double réservoir",
+      "description": "Taille-crayons avec réservoir et lame en acier.",
+      "price": 1.5,
+      "quantity": 350,
+      "category": "Accessoires",
+      "imageUrl": "https://picsum.photos/seed/sharpener1/600/400",
+      "selected": false,
+      "available": true
+    },
+    {
+      "id": "18",
+      "name": "Set de géométrie (compas, rapporteur, équerre)",
+      "description": "Set complet pour géométrie scolaire.",
+      "price": 7.9,
+      "quantity": 70,
+      "category": "Matériel",
+      "imageUrl": "https://picsum.photos/seed/geometry1/600/400",
+      "selected": false,
+      "available": true
+    },
+    {
+      "id": "19",
+      "name": "Marqueur fluo - pack 4",
+      "description": "Pack 4 marqueurs fluo haute visibilité.",
+      "price": 2.4,
+      "quantity": 230,
+      "category": "Stylos",
+      "imageUrl": "https://picsum.photos/seed/highlighter1/600/400",
+      "selected": true,
+      "available": true
+    },
+    {
+      "id": "20",
+      "name": "Pack papeterie rentrée (essentiel)",
+      "description": "Pack contenant cahier, trousse, stylo, gomme — kit entrée scolaire.",
+      "price": 12,
+      "quantity": 120,
+      "category": "Kits",
+      "imageUrl": "https://picsum.photos/seed/kit1/600/400",
+      "selected": true,
+      "available": true
+    },
+    {
+      "id": "21",
+      "name": "Cartouches d'encre universelles (set 2)",
+      "description": "Cartouches compatibles pour imprimantes domestiques.",
+      "price": 14.5,
+      "quantity": 40,
+      "category": "Informatique & Impression",
+      "imageUrl": "https://picsum.photos/seed/ink1/600/400",
+      "selected": false,
+      "available": true
+    },
+    {
+      "id": "22",
+      "name": "Clé USB 32GB",
+      "description": "Clé USB 3.0 32GB, compatible PC/Mac.",
+      "price": 8.9,
+      "quantity": 85,
+      "category": "Informatique & Impression",
+      "imageUrl": "https://picsum.photos/seed/usb1/600/400",
+      "selected": false,
+      "available": true
+    },
+    {
+      "id": "23",
+      "name": "Trombones 50g",
+      "description": "Trombones métalliques standard, boîte 50g.",
+      "price": 0.75,
+      "quantity": 420,
+      "category": "Accessoires",
+      "imageUrl": "https://picsum.photos/seed/paperclip1/600/400",
+      "selected": false,
+      "available": true
+    },
+    {
+      "id": "24",
+      "name": "Porte-documents rigide A4",
+      "description": "Porte-documents 40 pochettes, idéal pour notes et dossiers.",
+      "price": 9,
+      "quantity": 50,
+      "category": "Classement",
+      "imageUrl": "https://picsum.photos/seed/portfolio1/600/400",
+      "selected": false,
+      "available": true
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Client Demo",
+      "email": "client@demo.com"
+    }
+  ],
+  "orders": []
+}
